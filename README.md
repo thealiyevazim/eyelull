@@ -12,7 +12,7 @@ A one-minute rest for your eyes, led by the taps of your trackpad.
 
 macOS 14 or later · Apple silicon and Intel · Free, Pro is $9.99 once
 
-<img src="images/window-en.png" width="400" alt="The Eyelull window with a button to rest for a minute, the shortcut and Pro settings">
+<img src="images/eyelull.png" width="800" alt="Rest your eyes from any app: the Eyelull window with the shortcut and Pro settings">
 
 </div>
 
